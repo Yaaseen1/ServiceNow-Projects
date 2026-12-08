@@ -6,7 +6,7 @@ A scoped ServiceNow application that bridges Security Operations (SecOps) and IT
 
 ## Demo
 
-[▶ Watch the finale](https://youtu.be/8mQg__wuzi4) — the full walkthrough, tying together intake, AI triage, MITRE mapping, escalation, and the SOC dashboard.
+[▶ Watch the finale](https://youtu.be/9X2_If6b-FI) — the full walkthrough, tying together intake, AI triage, MITRE mapping, escalation, and the SOC dashboard.
 
 Want more detail?
 - [Deep dive: Securing Custom AI](https://youtu.be/W8k8ZqyxyMU) — a closer look under the hood

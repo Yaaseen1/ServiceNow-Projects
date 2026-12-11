@@ -93,8 +93,7 @@ Targets would be agreed with stakeholders. Candidate measures:
 | Hardware Stage table | Staging table for inbound events. Each row gets a Hardware Number (HWN0001001, ...). |
 | Asset Lifecycle table | The managed record of each asset and its state. Each row gets an Asset Lifecycle Number (ALN0001001, ...). |
 | Auto-numbering | Number Maintenance counters plus a read-only number field on each table, for traceability like Incident numbers. |
-| Flow: Process Inbound Hardware Data | Creates an Asset Lifecycle record and sets its state when a Hardware Stage record is created. |
-| Business Rule | Defaults Lifecycle State to In Stock if it is ever empty. |
+R| Business Rule | Defaults Lifecycle State to In Stock if it is ever empty. |
 | Service Catalog item: Hardware Refresh Request | Variables for hostname, asset lifecycle number and expiry date. Generates tasks for the right teams. |
 | Flow: Raise Hardware Refresh Request | When an asset becomes Pending Refresh, submits the catalog request and writes the request back onto the asset record (Hardware Refresh Request field). Runs once per asset. |
 | MID Server + Discovery | MID Server validated; Discovery scans a Windows host into the CMDB (hardware, OS, installed software). |
@@ -135,10 +134,6 @@ This is a portfolio build, so I'd rather be clear about where it stops:
 - **The loop isn't closed.** Completing the refresh request doesn't yet update the asset's lifecycle state.
 - **No notifications.** Requests and approvals are created, but no emails or alerts go out.
 - **Not production-hardened.** There's no authentication model beyond basic REST access, no volume testing, and it runs on a developer instance.
-
-## 🤖 Built with AI assistance
-
-I built AALE with Claude as a development assistant, mainly for drafting scripts, debugging and talking through design choices. I designed the process, made the decisions, reviewed the code, and tested every flow on my instance. AI is not a component of the app: it does not call Claude or Now Assist at runtime.
 
 ## 🎥 Demos
 

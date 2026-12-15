@@ -2,7 +2,7 @@
 
 *Automating IT asset lifecycle decisions so hardware renewals and unapproved software are caught before they become cost or audit problems.*
 
-**Status:** ✅ Core build complete: event ingestion, lifecycle automation, tracking numbers, MID Server + Discovery feeding AALE (hardware and software), a software policy with approvals, and the ITSM layer (catalog requests and approvals). 🎬 Demos 1–3 are posted; Demo 4 (Discovery to software policy) is coming.
+**Status:** ✅ Core build complete: event ingestion, lifecycle automation, tracking numbers, MID Server + Discovery feeding AALE (hardware and software), a software policy with approvals, and the ITSM layer (catalog requests and approvals). 🎬 Demos 1–4 are posted.
 
 ## 🎯 The Business Problem
 
